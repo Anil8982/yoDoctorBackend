@@ -1,2 +1,8 @@
-node_module
+# Ignore environment variables
 .env
+
+# Ignore all .env files like .env.local, .env.production, etc.
+.env.*
+
+# Ignore node modules
+node_modules/
